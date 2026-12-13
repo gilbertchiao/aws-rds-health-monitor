@@ -22,13 +22,13 @@
   },
   "type": "commonjs",
   "dependencies": {
-    "@aws-sdk/client-rds": "^3.1159.0",
-    "@aws-sdk/client-ses": "^3.1159.0"
+    "@aws-sdk/client-rds": "^3.1179.0",
+    "@aws-sdk/client-ses": "^3.1179.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "jest": "^30.5.2"
   }
 }
